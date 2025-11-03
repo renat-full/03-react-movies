@@ -22,7 +22,7 @@ function App() {
     setError(false);
     setMovies([]);
     try {
-      const data = await fetchMovies(title);
+      const data = await fetchMovies(title, 1);
       if (data.results.length === 0) {
         toast.error('No movies found for your request.');
       }
